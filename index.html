@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dark Realm RPG</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="gameShell">
+    <canvas id="game" width="1280" height="720"></canvas>
+    <div id="startOverlay">
+      <div class="panel heroPanel">
+        <h1>DARK REALM RPG</h1>
+        <p>v24.7 - HD Fantasy Visual Overhaul</p>
+        <button id="startBtn">Start Game + Music</button>
+        <small>ZQSD / arrow keys move · Space dodge · X block · R weapon skill · U v20 menu · click attack/door/chest · E talk</small>
+      </div>
+    </div>
+    <div id="topHud">
+      <div class="orb red"><span id="hpText">100/100</span></div>
+      <div class="hudMid">
+        <b id="zoneName">Rivertown</b>
+        <span id="levelText">Level 1 Warrior</span>
+        <div class="xpbar"><div id="xpFill"></div></div>
+      </div>
+      <div class="orb blue"><span id="mpText">50/50</span></div>
+      <div class="gold"><span class="coinMark">Gold</span> <span id="goldText">0</span></div>
+    </div>
+    <div id="questTracker" class="glass"></div>
+    <div id="bottomBar" class="woodbar">
+      <button class="woodBtn" data-action="inventory"><span class="hotkey">I</span>Inventory</button>
+      <button class="woodBtn" data-action="character"><span class="hotkey">C</span>Gear</button>
+      <button class="woodBtn" data-action="skills"><span class="hotkey">K</span>Skills</button>
+      <button class="woodBtn" data-action="quest"><span class="hotkey">J</span>Quests</button>
+      <button class="woodBtn" data-action="map"><span class="hotkey">M</span>Map</button>
+      <button class="woodBtn" data-action="more"><span class="hotkey">+</span>More</button>
+    </div>
+    <div id="dialogue" class="panel hidden"></div>
+    <div id="window" class="panel hidden"></div>
+    <div id="toast"></div>
+  </div>
+  <script src="game.js"></script>
+  <script src="audio_hotfix_v244.js"></script>
+</body>
+</html>
